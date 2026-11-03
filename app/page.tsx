@@ -3,8 +3,8 @@
 import { useRef, useState } from 'react';
 import { cabinetArtwork } from '../lib/cabinet-art';
 
-const weeks = ['week-1', 'week-2', 'week-3', 'week-4', 'week-5'];
-const folderNames: Record<string, string> = { 'week-1': 'week1', 'week-2': 'Prototype1', 'week-3': 'Prototype2', 'week-4': 'Prototype3', 'week-5': 'Prototype4' };
+const weeks = ['week-1', 'week-2', 'week-3', 'week-4', 'week-5', 'week-6'];
+const folderNames: Record<string, string> = { 'week-1': 'week1', 'week-2': 'Prototype1', 'week-3': 'Prototype2', 'week-4': 'Prototype3', 'week-5': 'Prototype4', 'week-6': 'Prototype5' };
 
 export default function Home() {
   const [activeWeek, setActiveWeek] = useState('week-1');
@@ -29,7 +29,7 @@ export default function Home() {
       </header>
 
       <section className="filing-cabinet" aria-label="Weekly documentation folders">
-        <div className="cabinet-art" role="img" aria-label="Silvia Zhang — thesis documentation. An illustrated paper archive with five weekly folders." dangerouslySetInnerHTML={{ __html: cabinetArtwork }} />
+        <div className="cabinet-art" role="img" aria-label="Silvia Zhang — thesis documentation. An illustrated paper archive with six weekly folders." dangerouslySetInnerHTML={{ __html: cabinetArtwork }} />
         <nav className="folder-tabs" aria-label="Weekly entries">
           {weeks.map((week) => (
             <button
@@ -181,6 +181,13 @@ export default function Home() {
                 <source src="/videos/puppy-playtest.mp4" type="video/mp4" />
                 Your browser does not support this video.
               </video>
+            </article>
+          )}
+
+          {activeWeek === 'week-6' && (
+            <article id="week-6-panel" className="week-panel empty-panel">
+              <p className="week-label">Week 6</p>
+              <h2>Prototype5</h2>
             </article>
           )}
         </div>

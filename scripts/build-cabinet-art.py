@@ -14,6 +14,7 @@ def lettering(rects, key):
 # Every folder is a closed shape that continues behind the front cover.
 # The lower edge stays occluded throughout the complete hover movement.
 folders = {
+    6: ('M199 121 L200 106 Q200 91 215 91 L615 90 C638 90 641 47 669 47 L780 49 C806 49 812 91 838 91 L905 91 Q920 91 920 106 L926 490 L187 490 Z', (683,46,90,30)),
     5: ('M196 147 L196 132 Q196 119 210 119 L445 119 C468 119 474 76 503 76 L611 78 C638 78 640 101 657 120 L909 119 Q922 119 922 133 L929 500 L184 500 Z', (518,86,89,30)),
     4: ('M193 177 L194 162 Q194 147 209 147 L615 146 C638 146 641 103 669 103 L780 105 C806 105 812 147 838 147 L909 147 Q924 147 924 162 L932 510 L182 510 Z', (683,119,90,30)),
     3: ('M190 234 L191 221 Q191 206 206 206 L449 206 C474 206 478 163 511 163 L610 162 C637 162 641 206 665 206 L913 206 Q927 206 928 221 L936 520 L178 520 Z', (516,180,91,30)),
@@ -21,7 +22,7 @@ folders = {
     1: ('M184 330 L186 299 Q186 285 201 285 L397 285 C420 285 426 244 451 244 L606 244 C632 244 638 285 665 285 L919 285 Q935 285 936 301 L942 540 L172 540 Z', (490,257,91,29)),
 }
 # Longer prototype names use typewriter lettering sized to fit each tab.
-prototype_labels = {2: (747, 242, 118), 3: (561, 201, 126), 4: (728, 141, 126), 5: (560, 108, 126)}
+prototype_labels = {2: (747, 242, 118), 3: (561, 201, 126), 4: (728, 141, 126), 5: (560, 108, 126), 6: (728, 85, 126)}
 layers = []
 for week, (path, label) in folders.items():
     art = f'<g class="folder-layer layer-week-{week}"><path d="{path}"/>'
@@ -58,4 +59,4 @@ p = ROOT / 'docs/index.html'
 html = p.read_text()
 start = html.index('        <div class="cabinet-art"') if '        <div class="cabinet-art"' in html else html.index('        <img class="cabinet-art"')
 end = html.index('        <nav class="folder-tabs"', start)
-p.write_text(html[:start] + '        <div class="cabinet-art" role="img" aria-label="Silvia Zhang — thesis documentation. An illustrated paper archive with five weekly folders.">' + artwork + '</div>\n' + html[end:])
+p.write_text(html[:start] + '        <div class="cabinet-art" role="img" aria-label="Silvia Zhang — thesis documentation. An illustrated paper archive with six weekly folders.">' + artwork + '</div>\n' + html[end:])

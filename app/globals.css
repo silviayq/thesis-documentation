@@ -16,7 +16,8 @@ body.reading { overflow: hidden; }
 .filing-cabinet:has(.week-2:focus-visible) .layer-week-2,
 .filing-cabinet:has(.week-3:focus-visible) .layer-week-3,
 .filing-cabinet:has(.week-4:focus-visible) .layer-week-4,
-.filing-cabinet:has(.week-5:focus-visible) .layer-week-5 { transform: translateY(calc(-1 * var(--folder-lift))); }
+.filing-cabinet:has(.week-5:focus-visible) .layer-week-5,
+.filing-cabinet:has(.week-6:focus-visible) .layer-week-6 { transform: translateY(calc(-1 * var(--folder-lift))); }
 .folder-hotspot { position: absolute; z-index: 10; border: 0; background: transparent; padding: 0; border-radius: 4px; }
 .folder-hotspot::before { content: ""; position: absolute; inset: calc(-1 * var(--folder-lift)) -4px -4px; }
 .folder-hotspot:focus-visible { outline: 2px dashed #111; outline-offset: 2px; }
@@ -25,13 +26,15 @@ body.reading { overflow: hidden; }
 .filing-cabinet:has(.week-2:hover) .layer-week-2,
 .filing-cabinet:has(.week-3:hover) .layer-week-3,
 .filing-cabinet:has(.week-4:hover) .layer-week-4,
-.filing-cabinet:has(.week-5:hover) .layer-week-5 { transform: translateY(calc(-1 * var(--folder-lift))); }
+.filing-cabinet:has(.week-5:hover) .layer-week-5,
+.filing-cabinet:has(.week-6:hover) .layer-week-6 { transform: translateY(calc(-1 * var(--folder-lift))); }
 }
 .week-1 { left: 37%; top: 17.4%; width: 21%; height: 3%; }
 .week-2 { left: 58%; top: 14.6%; width: 17%; height: 3.7%; }
 .week-3 { left: 41%; top: 11.7%; width: 17%; height: 3%; }
 .week-4 { left: 57%; top: 7.6%; width: 17%; height: 3.7%; }
 .week-5 { left: 41%; top: 5.3%; width: 17%; height: 3%; }
+.week-6 { left: 57%; top: 3.4%; width: 17%; height: 3%; }
 .mobile-folders { display: none; }
 .entry-reader { width: min(940px, calc(100% - 48px)); max-width: none; max-height: calc(100svh - 64px); margin: auto; padding: 0; border: 1px solid #282828; background: #fafaf8; color: #1b1b1b; overscroll-behavior: contain; }
 .entry-reader::backdrop { background: rgb(25 25 25 / 32%); backdrop-filter: blur(3px); }
