@@ -185,9 +185,24 @@ export default function Home() {
           )}
 
           {activeWeek === 'week-6' && (
-            <article id="week-6-panel" className="week-panel empty-panel">
+            <article id="week-6-panel" className="week-panel">
               <p className="week-label">Week 6</p>
               <h2>Prototype5</h2>
+              <iframe className="youtube-video" src="https://www.youtube-nocookie.com/embed/0Vf31b6s3GA" title="FETCH MODE! prototype video" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+              <div className="text concept-description">
+                <p>FETCH MODE! is an interactive system that connects a physical ball launcher to three digital mini-games built in Unity. Based on what happens on screen, the person chooses a ball color for their next move and guides the dog to retrieve it. When the ball is returned to the launcher, a camera detects its color and registers it as an input for the game.</p>
+                <p className="video-link"><a href="https://www.youtube.com/watch?v=0Vf31b6s3GA" target="_blank" rel="noopener noreferrer">Watch FETCH MODE! on YouTube</a></p>
+              </div>
+              <section className="prototype-updates" aria-labelledby="prototype-5-plans-title">
+                <h3 id="prototype-5-plans-title">Play test notes &amp; Future plan</h3>
+                <ol>
+                  <li>Develop around 20 mini-games with different rules, challenges, and levels of difficulty. I want to explore how a familiar game of fetch can become part of a variety of digital play experiences.</li>
+                  <li>
+                    Design my own ball launcher that is better suited for indoor play.
+                    <p>I also plan to integrate a gate to hold the returned ball in the camera’s view and an LED light ring to provide consistent lighting for more accurate color recognition. The gate will release the ball once its color has been registered and the game is ready for the next round.</p>
+                  </li>
+                </ol>
+              </section>
             </article>
           )}
         </div>

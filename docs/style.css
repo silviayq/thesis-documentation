@@ -60,6 +60,8 @@ figcaption { font-size: 13px; margin-top: 10px; }
 .prototype-video { display: block; width: 100%; height: auto; margin: 32px 0 0; background: #111; }
 .prototype-updates { margin-top: 56px; padding-top: 28px; border-top: 1px solid #222; }
 .prototype-updates h3 { margin: 0 0 24px; }
+.prototype-updates ol { list-style: decimal; padding-left: 22px; }
+.prototype-updates li p { margin: 12px 0 0; }
 .youtube-video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; margin-top: 32px; background: #111; }
 .video-link { font-size: 16px; line-height: 1.75; margin: 16px 0 0; }
 .video-link a { color: inherit; text-underline-offset: 4px; }
